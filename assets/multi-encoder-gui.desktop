@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Codificador Multi-Formato
+Comment=Codifica archivos/texto a Base64, Hex, Base32, Base85, Z85 o ASCII85 y extrae texto de imágenes, documentos y comprimidos
+Exec=python3 __RUTA_PROYECTO__/main.py
+Icon=__RUTA_PROYECTO__/assets/icono-256.png
+Terminal=false
+Categories=Utility;Development;
+StartupWMClass=Codificador Multi-Formato

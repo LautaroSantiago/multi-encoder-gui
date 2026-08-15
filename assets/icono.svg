@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#173a2c"/>
+      <stop offset="1" stop-color="#0d1f17"/>
+    </linearGradient>
+    <linearGradient id="acento" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4fc784"/>
+      <stop offset="1" stop-color="#3ea86b"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Fondo redondeado, mismo tono que el resto de tus apps -->
+  <rect x="8" y="8" width="240" height="240" rx="46" fill="url(#fondo)" stroke="#2a4a3c" stroke-width="3"/>
+
+  <!-- Hoja de archivo (lo que se sube: imagen, documento, zip, etc.) -->
+  <g transform="translate(30,64)">
+    <path d="M0 0 H62 L88 26 V128 H0 Z" fill="#0d1f17" stroke="#3ea86b" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M62 0 V26 H88 Z" fill="#16332a" stroke="#3ea86b" stroke-width="4" stroke-linejoin="round"/>
+    <line x1="16" y1="56" x2="72" y2="56" stroke="#3ea86b" stroke-width="5" stroke-linecap="round" opacity="0.55"/>
+    <line x1="16" y1="76" x2="72" y2="76" stroke="#3ea86b" stroke-width="5" stroke-linecap="round" opacity="0.55"/>
+    <line x1="16" y1="96" x2="52" y2="96" stroke="#3ea86b" stroke-width="5" stroke-linecap="round" opacity="0.55"/>
+  </g>
+
+  <!-- Flecha de conversión -->
+  <path d="M126 128 H150" stroke="url(#acento)" stroke-width="8" stroke-linecap="round"/>
+  <path d="M140 114 L156 128 L140 142" fill="none" stroke="url(#acento)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Panel con varios formatos de salida apilados (a diferencia del "01" -->
+  <!-- fijo del Convertidor Base64: acá se elige entre varios formatos)  -->
+  <g transform="translate(168,72)">
+    <rect x="0" y="0" width="58" height="112" rx="10" fill="#0d1f17" stroke="#3ea86b" stroke-width="3"/>
+    <!-- 3 renglones representando distintos formatos codificados, -->
+    <!-- el del medio resaltado (formato elegido) -->
+    <rect x="8" y="16" width="42" height="10" rx="3" fill="#3ea86b" opacity="0.35"/>
+    <rect x="8" y="51" width="42" height="10" rx="3" fill="url(#acento)"/>
+    <rect x="8" y="86" width="30" height="10" rx="3" fill="#3ea86b" opacity="0.35"/>
+    <!-- tilde chica sobre el renglón elegido -->
+    <path d="M46 46 L50 50 L56 40" fill="none" stroke="#0d1f17" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
